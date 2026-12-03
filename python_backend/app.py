@@ -3,6 +3,9 @@ from flask_cors import CORS
 from compiler_engine import compile_and_execute, get_connection, init_db
 
 app = Flask(__name__)
+@app.route("/")
+def home():
+    return "MediCompiler is running!"
 CORS(app)
 init_db()
 
