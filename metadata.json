@@ -1,0 +1,6 @@
+{
+  "name": "MediCompiler",
+  "description": "Domain-specific compiler and clinical workflow automation platform for hospital patient registration and appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
